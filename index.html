@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yummy Donuts</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/donut 5.jpeg">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container-lg">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-md">
+        <div class="container-fluid">
+
+            <a class="navbar-brand fw-bold d-md-none" href="#">Yummy Donuts</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto align-items-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#best-selling">Best Selling</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+
+                    <li class="nav-item d-none d-md-block">
+                        <a class="navbar-brand fw-bold" href="#">Yummy Donuts</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Gallery</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <div class="hero-section">
+        <img src="images/flying donut.jpg" alt="Donuts" class="hero-img">
+
+        <div class="hero-text">
+            <h1>Fresh & Delicious Donuts Made Just For You</h1>
+        </div>
+
+        <div class="hero-btn">
+            <button class="btn btn-dark">Order Now</button>
+        </div>
+    </div>
+
+    <!-- BEST SELLING -->
+    <section id="best-selling" class="text-center py-5">
+        <h2>Best Selling</h2>
+        <p>Our most loved donuts</p>
+
+        <div class="row g-4 ">
+            <div class="col-sm-4 ">
+                <img src="images/Strawberry donut.jpg" class="img-fluid best-img" alt="Strawberry Donut">
+                <h3>Strawberry Donut</h3>
+                <p>$2.00</p>
+            </div>
+
+            <div class="col-sm-4">
+                <img src="images/chocolate donut.jpeg" class="img-fluid best-img" alt="Chocolate Donut">
+                <h3>Chocolate Donut</h3>
+                <p>$2.00</p>
+            </div>
+
+            <div class="col-sm-4">
+                <img src="images/sprinkle donut.jpeg" class="img-fluid best-img" alt="Sprinkle Donut">
+                <h3>Sprinkle Donut</h3>
+                <p>$2.00</p>
+            </div>
+        </div>
+
+        <a href="#" class="btn btn-dark rounded-0 mt-3">All Donuts</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="text-center bg-danger-subtle py-5">
+        <div class="about-us px-4 mx-auto">
+            <h2>About Us</h2>
+            <p>
+                We bake fresh donuts every day using premium ingredients.
+                Our goal is to spread happiness through sweetness.
+            </p>
+            <a href="#" class="btn btn-dark rounded-0">Know More</a>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="text-center py-5">
+        <h2>Gallery</h2>
+
+        <div class="row row-cols-2 row-cols-sm-3 g-3 pt-3">
+            <div class="col"><img src="images/donut 1.jpeg" class="img-fluid gallery-img"></div>
+            <div class="col"><img src="images/donut 2.webp" class="img-fluid gallery-img"></div>
+            <div class="col"><img src="images/donut 3.jpg" class="img-fluid gallery-img"></div>
+            <div class="col"><img src="images/donut 4.jpeg" class="img-fluid gallery-img"></div>
+            <div class="col"><img src="images/donut 5.jpeg" class="img-fluid gallery-img"></div>
+            <div class="col"><img src="images/donut 6.jpeg" class="img-fluid gallery-img"></div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="text-center bg-light py-5">
+        <div class="contact mx-auto">
+            <h2 class="fw-bold">Join Our Mailing List</h2>
+            <p>Get updates on new donuts and special offers.</p>
+
+            <div class="input-group input-group-lg w-75 mx-auto mb-3">
+                <input type="email" class="form-control rounded-0 shadow-none"
+                       placeholder="Email Address">
+                <button class="btn btn-dark rounded-0">
+                    <i class="bi bi-cursor-fill"></i>
+                </button>
+            </div>
+
+            <div class="social-media py-3">
+                <i class="bi bi-facebook fs-4 px-2"></i>
+                <i class="bi bi-youtube fs-4 px-2"></i>
+                <i class="bi bi-linkedin fs-4 px-2"></i>
+                <i class="bi bi-pinterest fs-4 px-2"></i>
+                <i class="bi bi-twitter fs-4 px-2"></i>
+            </div>
+
+            <small>&copy; 2025 Yummy Donuts</small>
+        </div>
+    </section>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
